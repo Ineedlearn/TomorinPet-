@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>测试页面</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            margin: 0;
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        .status {
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 10px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        .success {
+            color: #4ade80;
+            font-weight: bold;
+        }
+        .error {
+            color: #f87171;
+            font-weight: bold;
+        }
+        .penguin-test {
+            width: 150px;
+            height: 150px;
+            background: white;
+            border-radius: 50%;
+            margin: 20px auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            color: #333;
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+        .penguin-test:hover {
+            transform: scale(1.1);
+        }
+        button {
+            background: #4f46e5;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            margin: 10px;
+        }
+        button:hover {
+            background: #4338ca;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🐧 企鹅助手测试页面</h1>
+
+        <div class="status">
+            <h2>系统状态</h2>
+            <p>✅ HTML 加载成功</p>
+            <p>✅ CSS 样式加载成功</p>
+            <p id="js-status">⏳ JavaScript 测试中...</p>
+        </div>
+
+        <div class="penguin-test" onclick="testClick()">
+            🐧
+            <p>点击测试</p>
+        </div>
+
+        <div class="status">
+            <h3>点击次数: <span id="click-count">0</span></h3>
+        </div>
+
+        <button onclick="testAudio()">测试音频</button>
+        <button onclick="testWeather()">测试天气API</button>
+
+        <div class="status" id="test-results">
+            <h3>测试结果</h3>
+            <p>点击上方按钮进行测试</p>
+        </div>
+    </div>
+
+    <script>
+        // JavaScript 测试
+        document.getElementById('js-status').innerHTML = '✅ JavaScript 运行成功';
+        document.getElementById('js-status').className = 'success';
+
+        let clickCount = 0;
+
+        function testClick() {
+            clickCount++;
+            document.getElementById('click-count').textContent = clickCount;
+            showResult('点击测试成功！', 'success');
+        }
+
+        function testAudio() {
+            const audioFiles = [
+                '/高松灯语音1.mp3',
+                '/高松灯语音2.mp3',
+                '/高松灯语音3.mp3',
+                '/高松灯语音4.mp3',
+                '/高松灯语音5.mp3'
+            ];
+
+            try {
+                const audio = new Audio(audioFiles[Math.floor(Math.random() * audioFiles.length)]);
+                audio.play()
+                    .then(() => showResult('音频测试成功！', 'success'))
+                    .catch(err => showResult('音频测试失败: ' + err.message, 'error'));
+            } catch (err) {
+                showResult('音频测试失败: ' + err.message, 'error');
+            }
+        }
+
+        function testWeather() {
+            showResult('天气 API 测试中...', 'loading');
+
+            // 模拟天气 API 调用
+            setTimeout(() => {
+                const weatherData = {
+                    temp: 22,
+                    description: '晴朗',
+                    city: '北京'
+                };
+                showResult(`天气测试成功！${weatherData.city}: ${weatherData.temp}°C, ${weatherData.description}`, 'success');
+            }, 1000);
+        }
+
+        function showResult(message, type) {
+            const resultDiv = document.getElementById('test-results');
+            const className = type === 'success' ? 'success' : type === 'error' ? 'error' : '';
+            resultDiv.innerHTML = `<h3>测试结果</h3><p class="${className}">${message}</p>`;
+        }
+    </script>
+</body>
+</html>

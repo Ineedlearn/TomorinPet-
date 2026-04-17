@@ -1,0 +1,121 @@
+2026-04-17 04:37:34,753 - main - INFO - === Logging system initialized ===
+2026-04-17 04:37:34,753 - main - INFO - Log file: logs/app_20260417_043734.log
+2026-04-17 04:37:34,754 - main - INFO - Log level: INFO
+2026-04-17 04:37:34,754 - main - INFO - Timestamp: 20260417_043734
+2026-04-17 04:37:35,727 - main - INFO - Included router: routers.aihub.router
+2026-04-17 04:37:35,752 - main - INFO - Included router: routers.auth.router
+2026-04-17 04:37:35,756 - main - INFO - Included router: routers.health.router
+2026-04-17 04:37:35,782 - main - INFO - Included router: routers.settings.router
+2026-04-17 04:37:35,828 - main - INFO - Included router: routers.storage.router
+2026-04-17 04:37:35,839 - main - INFO - Included router: routers.user.router
+2026-04-17 04:37:35,849 - main - INFO - Included router: routers.weather.router
+2026-04-17 04:37:35,851 - main - INFO - === Application startup initiated ===
+2026-04-17 04:37:35,851 - services.database - INFO - Ignore creating tables
+2026-04-17 04:37:35,851 - services.mock_data - INFO - Ignore initialize data
+2026-04-17 04:37:35,851 - services.auth - INFO - Ignore initialize admin
+2026-04-17 04:37:35,851 - main - INFO - === Application startup completed successfully ===
+2026-04-17 04:37:40,870 - httpcore.connection - DEBUG - connect_tcp.started host='ipapi.co' port=443 local_address=None timeout=5.0 socket_options=None
+2026-04-17 04:37:40,882 - httpcore.connection - DEBUG - connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x7fc455a56770>
+2026-04-17 04:37:40,882 - httpcore.connection - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x7fc4563739c0> server_hostname='ipapi.co' timeout=5.0
+2026-04-17 04:37:40,891 - httpcore.connection - DEBUG - start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x7fc456349750>
+2026-04-17 04:37:40,892 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'GET']>
+2026-04-17 04:37:40,893 - httpcore.http11 - DEBUG - send_request_headers.complete
+2026-04-17 04:37:40,893 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'GET']>
+2026-04-17 04:37:40,893 - httpcore.http11 - DEBUG - send_request_body.complete
+2026-04-17 04:37:40,894 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'GET']>
+2026-04-17 04:37:40,970 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Fri, 17 Apr 2026 11:37:40 GMT'), (b'Content-Type', b'application/json'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Nel', b'{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}'), (b'Server', b'cloudflare'), (b'Allow', b'GET, POST, OPTIONS, OPTIONS, HEAD'), (b'X-Frame-Options', b'DENY'), (b'Vary', b'Host, origin'), (b'X-Content-Type-Options', b'nosniff'), (b'Referrer-Policy', b'same-origin'), (b'Cross-Origin-Opener-Policy', b'same-origin'), (b'Content-Security-Policy-Report-Only', b"default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://*.stripe.com https://*.paddle.com https://www.google.com https://www.gstatic.com https://maps.gstatic.com https://maps.googleapis.com https://www.google.com/recaptcha/ https://www.gstatic.com/recaptcha/; style-src 'self' 'unsafe-inline' https://*.paddle.com https://fonts.gstatic.com https://fonts.googleapis.com; img-src 'self' data: https://ipapi.co https://maps.gstatic.com https://maps.googleapis.com https://*.stripe.com; font-src 'self' data: https://fonts.gstatic.com https://fonts.googleapis.com; frame-src 'self' https://www.google.com https://*.stripe.com https://*.paddle.com https://www.google.com/recaptcha/ https://recaptcha.google.com/recaptcha/; connect-src 'self' https://ipapi.co/ https://*.paddle.com https://*.stripe.com https://maps.googleapis.com https://www.google.com/recaptcha/; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self';"), (b'cf-cache-status', b'DYNAMIC'), (b'Report-To', b'{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=VzuNORpcN6I40BuUmleoXhEp2RV1epBWbE1VgAjyvc2DjaCooxooxmufvyw04c91yTydaRbjegp%2BkKYQuLgPR1b0o9dnYOqtjqzZxTQ48%2FEoGYx4h8nw0RZj"}]}'), (b'Content-Encoding', b'gzip'), (b'CF-RAY', b'9edb239e9d7fdbd1-LAX')])
+2026-04-17 04:37:40,971 - httpx - INFO - HTTP Request: GET https://ipapi.co/172.20.0.238/json/ "HTTP/1.1 200 OK"
+2026-04-17 04:37:40,972 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'GET']>
+2026-04-17 04:37:40,972 - httpcore.http11 - DEBUG - receive_response_body.complete
+2026-04-17 04:37:40,972 - httpcore.http11 - DEBUG - response_closed.started
+2026-04-17 04:37:40,972 - httpcore.http11 - DEBUG - response_closed.complete
+2026-04-17 04:37:40,973 - httpcore.connection - DEBUG - close.started
+2026-04-17 04:37:40,973 - httpcore.connection - DEBUG - close.complete
+2026-04-17 04:37:41,000 - httpcore.connection - DEBUG - connect_tcp.started host='api.openweathermap.org' port=443 local_address=None timeout=10.0 socket_options=None
+2026-04-17 04:37:41,262 - httpcore.connection - DEBUG - connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x7fc456349750>
+2026-04-17 04:37:41,263 - httpcore.connection - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x7fc455a1dec0> server_hostname='api.openweathermap.org' timeout=10.0
+2026-04-17 04:37:41,518 - httpcore.connection - DEBUG - start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x7fc4563a2890>
+2026-04-17 04:37:41,519 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'GET']>
+2026-04-17 04:37:41,520 - httpcore.http11 - DEBUG - send_request_headers.complete
+2026-04-17 04:37:41,520 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'GET']>
+2026-04-17 04:37:41,520 - httpcore.http11 - DEBUG - send_request_body.complete
+2026-04-17 04:37:41,520 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'GET']>
+2026-04-17 04:37:41,777 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Fri, 17 Apr 2026 11:37:41 GMT'), (b'Content-Type', b'application/json; charset=utf-8'), (b'Content-Length', b'506'), (b'Connection', b'keep-alive'), (b'X-Cache-Key', b'/data/2.5/weather?lang=zh_cn&lat=39.9&lon=116.41&units=metric'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Credentials', b'true'), (b'Access-Control-Allow-Methods', b'GET, POST')])
+2026-04-17 04:37:41,778 - httpx - INFO - HTTP Request: GET https://api.openweathermap.org/data/2.5/weather?lat=39.9042&lon=116.4074&appid=7bc83bf547565c1789c8414720e56329&units=metric&lang=zh_cn "HTTP/1.1 200 OK"
+2026-04-17 04:37:41,778 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'GET']>
+2026-04-17 04:37:41,778 - httpcore.http11 - DEBUG - receive_response_body.complete
+2026-04-17 04:37:41,779 - httpcore.http11 - DEBUG - response_closed.started
+2026-04-17 04:37:41,779 - httpcore.http11 - DEBUG - response_closed.complete
+2026-04-17 04:37:41,779 - httpcore.connection - DEBUG - close.started
+2026-04-17 04:37:41,780 - httpcore.connection - DEBUG - close.complete
+2026-04-17 04:44:40,961 - httpcore.connection - DEBUG - connect_tcp.started host='ipapi.co' port=443 local_address=None timeout=5.0 socket_options=None
+2026-04-17 04:44:40,974 - httpcore.connection - DEBUG - connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x7fc455a56ce0>
+2026-04-17 04:44:40,975 - httpcore.connection - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x7fc4563739c0> server_hostname='ipapi.co' timeout=5.0
+2026-04-17 04:44:40,984 - httpcore.connection - DEBUG - start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x7fc456349120>
+2026-04-17 04:44:40,986 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'GET']>
+2026-04-17 04:44:40,986 - httpcore.http11 - DEBUG - send_request_headers.complete
+2026-04-17 04:44:40,987 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'GET']>
+2026-04-17 04:44:40,987 - httpcore.http11 - DEBUG - send_request_body.complete
+2026-04-17 04:44:40,987 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'GET']>
+2026-04-17 04:44:41,052 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Fri, 17 Apr 2026 11:44:41 GMT'), (b'Content-Type', b'application/json'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Nel', b'{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}'), (b'Server', b'cloudflare'), (b'Allow', b'OPTIONS, HEAD, POST, GET, OPTIONS'), (b'X-Frame-Options', b'DENY'), (b'Vary', b'Host, origin'), (b'X-Content-Type-Options', b'nosniff'), (b'Referrer-Policy', b'same-origin'), (b'Cross-Origin-Opener-Policy', b'same-origin'), (b'Content-Security-Policy-Report-Only', b"default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://*.stripe.com https://*.paddle.com https://www.google.com https://www.gstatic.com https://maps.gstatic.com https://maps.googleapis.com https://www.google.com/recaptcha/ https://www.gstatic.com/recaptcha/; style-src 'self' 'unsafe-inline' https://*.paddle.com https://fonts.gstatic.com https://fonts.googleapis.com; img-src 'self' data: https://ipapi.co https://maps.gstatic.com https://maps.googleapis.com https://*.stripe.com; font-src 'self' data: https://fonts.gstatic.com https://fonts.googleapis.com; frame-src 'self' https://www.google.com https://*.stripe.com https://*.paddle.com https://www.google.com/recaptcha/ https://recaptcha.google.com/recaptcha/; connect-src 'self' https://ipapi.co/ https://*.paddle.com https://*.stripe.com https://maps.googleapis.com https://www.google.com/recaptcha/; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self';"), (b'cf-cache-status', b'DYNAMIC'), (b'Report-To', b'{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=kuoWhibiDH93L5aGHIsNZx8nSp9Qd7In2VVexirNXPdKPpsJPvDU3vwD4d0HYn%2FTGYlDxFEUdhst3viZEZ4WA%2Fa9HMSdP4Cz19BToPFrIPB9P9xvTFAxfMtG"}]}'), (b'Content-Encoding', b'gzip'), (b'CF-RAY', b'9edb2de02c4c69b6-LAX')])
+2026-04-17 04:44:41,053 - httpx - INFO - HTTP Request: GET https://ipapi.co/172.20.0.238/json/ "HTTP/1.1 200 OK"
+2026-04-17 04:44:41,053 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'GET']>
+2026-04-17 04:44:41,053 - httpcore.http11 - DEBUG - receive_response_body.complete
+2026-04-17 04:44:41,054 - httpcore.http11 - DEBUG - response_closed.started
+2026-04-17 04:44:41,054 - httpcore.http11 - DEBUG - response_closed.complete
+2026-04-17 04:44:41,054 - httpcore.connection - DEBUG - close.started
+2026-04-17 04:44:41,055 - httpcore.connection - DEBUG - close.complete
+2026-04-17 04:44:41,082 - httpcore.connection - DEBUG - connect_tcp.started host='api.openweathermap.org' port=443 local_address=None timeout=10.0 socket_options=None
+2026-04-17 04:44:41,129 - httpcore.connection - DEBUG - connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x7fc455a9d5a0>
+2026-04-17 04:44:41,130 - httpcore.connection - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x7fc455a1dc40> server_hostname='api.openweathermap.org' timeout=10.0
+2026-04-17 04:44:41,172 - httpcore.connection - DEBUG - start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x7fc455a9d330>
+2026-04-17 04:44:41,173 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'GET']>
+2026-04-17 04:44:41,174 - httpcore.http11 - DEBUG - send_request_headers.complete
+2026-04-17 04:44:41,174 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'GET']>
+2026-04-17 04:44:41,174 - httpcore.http11 - DEBUG - send_request_body.complete
+2026-04-17 04:44:41,174 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'GET']>
+2026-04-17 04:44:41,222 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Fri, 17 Apr 2026 11:44:41 GMT'), (b'Content-Type', b'application/json; charset=utf-8'), (b'Content-Length', b'507'), (b'Connection', b'keep-alive'), (b'X-Cache-Key', b'/data/2.5/weather?lang=zh_cn&lat=39.9&lon=116.41&units=metric'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Credentials', b'true'), (b'Access-Control-Allow-Methods', b'GET, POST')])
+2026-04-17 04:44:41,222 - httpx - INFO - HTTP Request: GET https://api.openweathermap.org/data/2.5/weather?lat=39.9042&lon=116.4074&appid=7bc83bf547565c1789c8414720e56329&units=metric&lang=zh_cn "HTTP/1.1 200 OK"
+2026-04-17 04:44:41,223 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'GET']>
+2026-04-17 04:44:41,223 - httpcore.http11 - DEBUG - receive_response_body.complete
+2026-04-17 04:44:41,223 - httpcore.http11 - DEBUG - response_closed.started
+2026-04-17 04:44:41,223 - httpcore.http11 - DEBUG - response_closed.complete
+2026-04-17 04:44:41,224 - httpcore.connection - DEBUG - close.started
+2026-04-17 04:44:41,224 - httpcore.connection - DEBUG - close.complete
+2026-04-17 04:50:41,248 - httpcore.connection - DEBUG - connect_tcp.started host='ipapi.co' port=443 local_address=None timeout=5.0 socket_options=None
+2026-04-17 04:50:41,259 - httpcore.connection - DEBUG - connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x7fc455a9e860>
+2026-04-17 04:50:41,259 - httpcore.connection - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x7fc455a1e240> server_hostname='ipapi.co' timeout=5.0
+2026-04-17 04:50:41,269 - httpcore.connection - DEBUG - start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x7fc456349480>
+2026-04-17 04:50:41,270 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'GET']>
+2026-04-17 04:50:41,271 - httpcore.http11 - DEBUG - send_request_headers.complete
+2026-04-17 04:50:41,271 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'GET']>
+2026-04-17 04:50:41,271 - httpcore.http11 - DEBUG - send_request_body.complete
+2026-04-17 04:50:41,271 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'GET']>
+2026-04-17 04:50:41,349 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Fri, 17 Apr 2026 11:50:41 GMT'), (b'Content-Type', b'application/json'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Nel', b'{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}'), (b'Server', b'cloudflare'), (b'Allow', b'HEAD, GET, OPTIONS, POST, OPTIONS'), (b'X-Frame-Options', b'DENY'), (b'Vary', b'Host, origin'), (b'X-Content-Type-Options', b'nosniff'), (b'Referrer-Policy', b'same-origin'), (b'Cross-Origin-Opener-Policy', b'same-origin'), (b'Content-Security-Policy-Report-Only', b"default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://*.stripe.com https://*.paddle.com https://www.google.com https://www.gstatic.com https://maps.gstatic.com https://maps.googleapis.com https://www.google.com/recaptcha/ https://www.gstatic.com/recaptcha/; style-src 'self' 'unsafe-inline' https://*.paddle.com https://fonts.gstatic.com https://fonts.googleapis.com; img-src 'self' data: https://ipapi.co https://maps.gstatic.com https://maps.googleapis.com https://*.stripe.com; font-src 'self' data: https://fonts.gstatic.com https://fonts.googleapis.com; frame-src 'self' https://www.google.com https://*.stripe.com https://*.paddle.com https://www.google.com/recaptcha/ https://recaptcha.google.com/recaptcha/; connect-src 'self' https://ipapi.co/ https://*.paddle.com https://*.stripe.com https://maps.googleapis.com https://www.google.com/recaptcha/; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self';"), (b'cf-cache-status', b'DYNAMIC'), (b'Report-To', b'{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=CX%2FJgoM8RjdlyhxPj3Je5Aa268uhUKfdD%2Bh78N7MRtbp6%2BBmz6N7qpa9oTATPekzp77XtTr12YKJiRvoPPeGnDARFOOxVUrHqR523gQsmqNvUhXTd8pbrGmH"}]}'), (b'Content-Encoding', b'gzip'), (b'CF-RAY', b'9edb36abfc382f43-LAX')])
+2026-04-17 04:50:41,350 - httpx - INFO - HTTP Request: GET https://ipapi.co/172.20.0.64/json/ "HTTP/1.1 200 OK"
+2026-04-17 04:50:41,350 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'GET']>
+2026-04-17 04:50:41,351 - httpcore.http11 - DEBUG - receive_response_body.complete
+2026-04-17 04:50:41,352 - httpcore.http11 - DEBUG - response_closed.started
+2026-04-17 04:50:41,352 - httpcore.http11 - DEBUG - response_closed.complete
+2026-04-17 04:50:41,352 - httpcore.connection - DEBUG - close.started
+2026-04-17 04:50:41,353 - httpcore.connection - DEBUG - close.complete
+2026-04-17 04:50:41,378 - httpcore.connection - DEBUG - connect_tcp.started host='api.openweathermap.org' port=443 local_address=None timeout=10.0 socket_options=None
+2026-04-17 04:50:41,427 - httpcore.connection - DEBUG - connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x7fc455a9feb0>
+2026-04-17 04:50:41,428 - httpcore.connection - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x7fc455a1e440> server_hostname='api.openweathermap.org' timeout=10.0
+2026-04-17 04:50:41,472 - httpcore.connection - DEBUG - start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x7fc455a9fc40>
+2026-04-17 04:50:41,472 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'GET']>
+2026-04-17 04:50:41,474 - httpcore.http11 - DEBUG - send_request_headers.complete
+2026-04-17 04:50:41,474 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'GET']>
+2026-04-17 04:50:41,475 - httpcore.http11 - DEBUG - send_request_body.complete
+2026-04-17 04:50:41,475 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'GET']>
+2026-04-17 04:50:41,521 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Fri, 17 Apr 2026 11:50:41 GMT'), (b'Content-Type', b'application/json; charset=utf-8'), (b'Content-Length', b'507'), (b'Connection', b'keep-alive'), (b'X-Cache-Key', b'/data/2.5/weather?lang=zh_cn&lat=39.9&lon=116.41&units=metric'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Credentials', b'true'), (b'Access-Control-Allow-Methods', b'GET, POST')])
+2026-04-17 04:50:41,522 - httpx - INFO - HTTP Request: GET https://api.openweathermap.org/data/2.5/weather?lat=39.9042&lon=116.4074&appid=7bc83bf547565c1789c8414720e56329&units=metric&lang=zh_cn "HTTP/1.1 200 OK"
+2026-04-17 04:50:41,522 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'GET']>
+2026-04-17 04:50:41,522 - httpcore.http11 - DEBUG - receive_response_body.complete
+2026-04-17 04:50:41,522 - httpcore.http11 - DEBUG - response_closed.started
+2026-04-17 04:50:41,523 - httpcore.http11 - DEBUG - response_closed.complete
+2026-04-17 04:50:41,524 - httpcore.connection - DEBUG - close.started
+2026-04-17 04:50:41,524 - httpcore.connection - DEBUG - close.complete
+2026-04-17 04:52:29,530 - services.database - DEBUG - [DB_OP] Starting database close
+2026-04-17 04:52:29,530 - services.database - INFO - Database connections closed
+2026-04-17 04:52:29,531 - services.database - DEBUG - [DB_OP] Database close completed in 0.0007s

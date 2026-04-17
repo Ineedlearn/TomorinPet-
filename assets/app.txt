@@ -1,0 +1,7 @@
+{
+ "appurl":"http://apps.yyh6.cn/qwyy/gxd2",
+ "api":"http://apps.yyh6.cn/qwyy/gxd2/app/",
+ "adid":"1021",
+ "jlid":"1087",
+ "appver":102
+}
